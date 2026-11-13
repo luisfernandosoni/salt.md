@@ -145,7 +145,7 @@ func (s *Server) createSession(userID string) (string, error) {
 func (s *Server) userByID(id string) *user {
 	var u user
 	var isAdmin, disabled int
-	err := s.db.QueryRow(`SELECT u.id, u.email, u.name, u.color, u.avatar, u.is_admin, u.disabled, COALESCE(m.role, '')
+	err := s.readDB().QueryRow(`SELECT u.id, u.email, u.name, u.color, u.avatar, u.is_admin, u.disabled, COALESCE(m.role, '')
 		FROM users u LEFT JOIN org_members m ON m.user_id = u.id WHERE u.id = ?`, id).
 		Scan(&u.ID, &u.Email, &u.Name, &u.Color, &u.Avatar, &isAdmin, &disabled, &u.OrgRole)
 	if err != nil {
@@ -186,7 +186,7 @@ func (s *Server) currentUser(r *http.Request) *user {
 			return u
 		}
 		var userID, id, scope, wsScope, prevAt, prevIP string
-		err := s.db.QueryRow(`SELECT id, user_id, scope, workspace_scope, COALESCE(last_used_at, ''), COALESCE(last_used_ip, '') FROM api_tokens WHERE token_hash = ?`, tokenHash(tok)).
+		err := s.readDB().QueryRow(`SELECT id, user_id, scope, workspace_scope, COALESCE(last_used_at, ''), COALESCE(last_used_ip, '') FROM api_tokens WHERE token_hash = ?`, tokenHash(tok)).
 			Scan(&id, &userID, &scope, &wsScope, &prevAt, &prevIP)
 		if err == nil {
 			// WHERE it was used from, not just when. A token that travels in a URL
@@ -226,7 +226,7 @@ func (s *Server) currentUser(r *http.Request) *user {
 		return nil
 	}
 	var userID, expires string
-	err := s.db.QueryRow(`SELECT user_id, expires_at FROM sessions WHERE token_hash = ?`, tokenHash(val)).Scan(&userID, &expires)
+	err := s.readDB().QueryRow(`SELECT user_id, expires_at FROM sessions WHERE token_hash = ?`, tokenHash(val)).Scan(&userID, &expires)
 	if err != nil {
 		return nil
 	}

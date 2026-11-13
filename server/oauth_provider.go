@@ -614,7 +614,7 @@ func (s *Server) handleOAuthRevoke(w http.ResponseWriter, r *http.Request) {
 // nil for anything else, so the caller can fall through to API tokens.
 func (s *Server) userForAccessToken(tok, ip string) *user {
 	var grantID, expires string
-	if s.db.QueryRow(`SELECT grant_id, expires_at FROM oauth_access WHERE token_hash = ?`, tokenHash(tok)).
+	if s.readDB().QueryRow(`SELECT grant_id, expires_at FROM oauth_access WHERE token_hash = ?`, tokenHash(tok)).
 		Scan(&grantID, &expires) != nil {
 		return nil
 	}
@@ -625,7 +625,7 @@ func (s *Server) userForAccessToken(tok, ip string) *user {
 		return nil
 	}
 	var userID, scope, workspaces, prevAt, prevIP string
-	if s.db.QueryRow(`SELECT user_id, scope, workspaces, COALESCE(last_used_at, ''), COALESCE(last_used_ip, '') FROM oauth_grants WHERE id = ?`, grantID).
+	if s.readDB().QueryRow(`SELECT user_id, scope, workspaces, COALESCE(last_used_at, ''), COALESCE(last_used_ip, '') FROM oauth_grants WHERE id = ?`, grantID).
 		Scan(&userID, &scope, &workspaces, &prevAt, &prevIP) != nil {
 		return nil
 	}
