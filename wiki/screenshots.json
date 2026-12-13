@@ -3,7 +3,7 @@
     "width": 1280,
     "height": 800
   },
-  "note": "Every shot records the source files it shows. check-wiki.mjs fails when one of them changed after takenAt — retake with: node scripts/shoot-wiki.mjs <id>",
+  "note": "Every shot records the source files it shows. check-wiki.mjs fails when one of them changed after takenAt \u2014 retake with: node scripts/shoot-wiki.mjs <id>",
   "shots": [
     {
       "id": "setup-welcome",
@@ -80,7 +80,7 @@
       ],
       "takenAt": {
         "web/src/components/Sidebar.tsx": "6081378a8fa9",
-        "web/src/components/Editor.tsx": "0095d094c9a9",
+        "web/src/components/Editor.tsx": "9dc3e34cbb44",
         "web/src/App.tsx": "dc80cafedd7c",
         "web/src/theme.css": "6a5de72d7e2c"
       }
@@ -141,7 +141,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/Editor.tsx": "0095d094c9a9",
+        "web/src/components/Editor.tsx": "9dc3e34cbb44",
         "web/src/theme.css": "6a5de72d7e2c"
       }
     },
@@ -204,7 +204,7 @@
       ],
       "takenAt": {
         "web/src/blocks.tsx": "24e5bb4899aa",
-        "web/src/components/Editor.tsx": "0095d094c9a9",
+        "web/src/components/Editor.tsx": "9dc3e34cbb44",
         "web/src/styles.css": "9f31529e8f1d",
         "web/src/theme.css": "6a5de72d7e2c"
       }
@@ -279,7 +279,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/Editor.tsx": "0095d094c9a9",
+        "web/src/components/Editor.tsx": "9dc3e34cbb44",
         "web/src/components/CommentsPanel.tsx": "6766e686b8ca",
         "web/src/components/InlineComments.tsx": "baac4234c8b5",
         "web/src/theme.css": "6a5de72d7e2c"
@@ -346,7 +346,7 @@
       ],
       "takenAt": {
         "web/src/components/SearchModal.tsx": "b0222524b0ce",
-        "server/searchindex.go": "f47d847a92ad",
+        "server/searchindex.go": "fa9710b2c2d8",
         "web/src/theme.css": "6a5de72d7e2c"
       }
     },
@@ -379,7 +379,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/CollectionView.tsx": "9d55edee7151",
+        "web/src/components/CollectionView.tsx": "c0059322cd83",
         "web/src/theme.css": "6a5de72d7e2c"
       }
     },
@@ -413,7 +413,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/CollectionView.tsx": "9d55edee7151",
+        "web/src/components/CollectionView.tsx": "c0059322cd83",
         "web/src/cardLayout.ts": "eb7f92584275",
         "web/src/theme.css": "6a5de72d7e2c"
       }
@@ -447,7 +447,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/CollectionView.tsx": "9d55edee7151",
+        "web/src/components/CollectionView.tsx": "c0059322cd83",
         "web/src/theme.css": "6a5de72d7e2c"
       }
     },
@@ -539,7 +539,7 @@
       ],
       "takenAt": {
         "server/public.go": "62d933047cbe",
-        "web/src/components/Editor.tsx": "0095d094c9a9",
+        "web/src/components/Editor.tsx": "9dc3e34cbb44",
         "web/src/theme.css": "6a5de72d7e2c"
       }
     },
@@ -601,7 +601,7 @@
         }
       ],
       "takenAt": {
-        "server/users.go": "69afb1c2f646",
+        "server/users.go": "cbc18b5f6856",
         "web/src/components/UserMenu.tsx": "83ca103283db",
         "web/src/theme.css": "6a5de72d7e2c"
       },
@@ -668,7 +668,7 @@
       ],
       "takenAt": {
         "web/src/components/AgentConnect.tsx": "dd2865c640de",
-        "server/mcp.go": "3d705cdaa799",
+        "server/mcp.go": "87b3e26d85d5",
         "web/src/theme.css": "6a5de72d7e2c"
       },
       "element": ".dialog"
@@ -699,7 +699,7 @@
         }
       ],
       "takenAt": {
-        "server/users.go": "69afb1c2f646",
+        "server/users.go": "cbc18b5f6856",
         "web/src/theme.css": "6a5de72d7e2c"
       },
       "element": ".dialog"
@@ -738,7 +738,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
         "server/uploads.go": "de2a2e0a275a",
         "server/instance.go": "c35df9908986",
         "web/src/theme.css": "6a5de72d7e2c"
@@ -778,7 +778,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
         "server/oauth.go": "758b020a3454",
         "web/src/theme.css": "6a5de72d7e2c"
       },
@@ -822,7 +822,7 @@
       ],
       "takenAt": {
         "web/src/components/GroupSync.tsx": "70e0027455bd",
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
         "server/groupsync_http.go": "1770857e5116",
         "web/src/theme.css": "6a5de72d7e2c"
       },
@@ -862,7 +862,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
         "server/mail_oauth.go": "d086e5fded79",
         "server/admin.go": "f66216a68a33",
         "web/src/theme.css": "6a5de72d7e2c"
@@ -901,7 +901,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
         "web/src/theme.css": "6a5de72d7e2c"
       },
       "element": ".dialog"
@@ -939,8 +939,8 @@
         }
       ],
       "takenAt": {
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
-        "server/webhooks.go": "49e796d4fa6b",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
+        "server/webhooks.go": "7cef793e510f",
         "web/src/theme.css": "6a5de72d7e2c"
       },
       "element": ".dialog"
@@ -979,7 +979,7 @@
       ],
       "element": ".dialog",
       "takenAt": {
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
         "server/export_html.go": "d036248c8d29",
         "web/src/theme.css": "6a5de72d7e2c"
       }
@@ -1017,7 +1017,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
         "server/backup.go": "7a2fc9954d76",
         "web/src/theme.css": "6a5de72d7e2c"
       },
@@ -1051,7 +1051,7 @@
         }
       ],
       "takenAt": {
-        "web/src/components/AdminSettings.tsx": "78eca46959b0",
+        "web/src/components/AdminSettings.tsx": "2790580296b9",
         "server/admin.go": "f66216a68a33",
         "server/lifecycle_account.go": "bb4c997808a6",
         "web/src/theme.css": "6a5de72d7e2c"
